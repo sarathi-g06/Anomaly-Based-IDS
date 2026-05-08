@@ -1,0 +1,17 @@
+{
+  "created_date": "2025-10-05 12:04:06",
+  "tensorflow_version": "2.19.0",
+  "model_type": "Hybrid 1D-CNN + BiLSTM",
+  "input_shape": [
+    193,
+    1
+  ],
+  "num_features": 193,
+  "num_classes": 10,
+  "total_parameters": 3378570,
+  "trainable_parameters": 3378314,
+  "training_epochs": 100,
+  "final_train_accuracy": 0.82007896900177,
+  "final_val_accuracy": 0.8124366402626038,
+  "test_accuracy": 0.8124980798181204
+}

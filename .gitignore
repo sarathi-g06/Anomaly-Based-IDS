@@ -1,0 +1,20 @@
+# Environments
+.venv/
+.idea/
+__pycache__/
+*.pyc
+
+# Large Datasets
+preprocessed_dataset.csv
+*.csv
+!sample_test_data.csv
+
+# Large Model Files (Keep the rebuilt lightweight model)
+*.h5
+!best_ids_model_rebuilt.h5
+!best_ids_model.h5
+!best_model.h5
+
+# OS specific files
+.DS_Store
+Thumbs.db
