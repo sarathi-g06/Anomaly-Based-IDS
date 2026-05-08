@@ -122,7 +122,7 @@ The architecture takes advantage of a hybrid deep learning approach:
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome!
-Feel free to check [issues page](https://github.com/yourusername/Anomaly-Based-IDS/issues).
+Feel free to check [issues page](https://github.com/sarathi-g06/Anomaly-Based-IDS/issues).
 
 ## 📝 License
 
